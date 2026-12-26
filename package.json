@@ -1,0 +1,26 @@
+{
+  "name": "welcome-wedding",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Welcome Wedding — multi-tenant Indian digital wedding invitation SaaS by Ganta Solutions",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed": "node seed/seed.mjs"
+  },
+  "dependencies": {
+    "firebase": "^11.1.0",
+    "framer-motion": "^15.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^5.4.11"
+  }
+}
