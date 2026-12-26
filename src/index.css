@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy-50: #fdf3f4;
+  --color-burgundy-100: #f9e1e4;
+  --color-burgundy-200: #f0b7bf;
+  --color-burgundy-300: #e18494;
+  --color-burgundy-400: #c94f66;
+  --color-burgundy-500: #a92c47;
+  --color-burgundy-600: #8c1d38;
+  --color-burgundy-700: #6d071a;
+  --color-burgundy-800: #570615;
+  --color-burgundy-900: #420410;
+  --color-burgundy-950: #2b020a;
+
+  --color-gold-100: #faf0d7;
+  --color-gold-200: #f3e2ac;
+  --color-gold-300: #ead084;
+  --color-gold-400: #dec05e;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b8912a;
+  --color-gold-700: #96741f;
+
+  --color-ivory: #fffaf0;
+  --color-cream: #fdf6e9;
+  --color-rosegold: #b76e79;
+  --color-rosegold-light: #e8b4b8;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Great Vibes", cursive;
+  --font-royal: "Cinzel", serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--color-ivory); color: #33231f; }
+
+/* Welcome-invitation entrance animation */
+@keyframes ww-rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes ww-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes ww-petal {
+  0%   { transform: translateY(-4vh) rotate(0deg); opacity: 0; }
+  12%  { opacity: .8; }
+  100% { transform: translateY(96vh) rotate(320deg); opacity: 0; }
+}
+.ww-rise  { animation: ww-rise .9s cubic-bezier(.22,.8,.32,1) both; }
+.ww-rise-1 { animation-delay: .12s; }
+.ww-rise-2 { animation-delay: .28s; }
+.ww-rise-3 { animation-delay: .46s; }
+.ww-rise-4 { animation-delay: .64s; }
+.ww-fade  { animation: ww-fade 1.4s ease both; }
+.ww-petal {
+  position: absolute; top: 0; border-radius: 62% 4px 62% 4px;
+  background: linear-gradient(135deg, #e8b4b8, #c94f66);
+  animation: ww-petal linear infinite; pointer-events: none; opacity: 0;
+}
+
+/* thin gold rule with centre diamond */
+.ww-divider {
+  display: flex; align-items: center; gap: .75rem; justify-content: center;
+}
+.ww-divider::before, .ww-divider::after {
+  content: ""; height: 1px; width: 72px;
+  background: linear-gradient(90deg, transparent, var(--color-gold-500));
+}
+.ww-divider::after {
+  background: linear-gradient(90deg, var(--color-gold-500), transparent);
+}
+
+/* Cinematic hero poster drift (used under/behind the hero video) */
+@keyframes ww-kenburns {
+  from { transform: scale(1) translateY(0); }
+  to   { transform: scale(1.12) translateY(-1.5%); }
+}
+.ww-kenburns { animation: ww-kenburns 24s ease-in-out infinite alternate; }
+
+/* Gold sheen sweep on premium cards */
+.ww-sheen { position: relative; overflow: hidden; }
+.ww-sheen::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(212,175,55,.18) 48%, transparent 62%);
+  transform: translateX(-120%); transition: transform .9s ease; pointer-events: none;
+}
+.ww-sheen:hover::after { transform: translateX(120%); }
+
+/* Accessible focus */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--color-burgundy-600);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-kenburns, .ww-petal, .ww-rise, .ww-rise-1, .ww-rise-2, .ww-rise-3, .ww-rise-4 {
+    animation: none !important;
+  }
+  html { scroll-behavior: auto; }
+}
