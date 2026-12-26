@@ -1,0 +1,23 @@
+{
+  "projects": {
+    "default": "welcome-wedding-dev",
+    "dev": "welcome-wedding-dev",
+    "prod": "welcome-wedding-prod"
+  },
+  "targets": {
+    "welcome-wedding-dev": {
+      "hosting": {
+        "main": ["welcome-wedding-dev"],
+        "app": ["welcome-wedding-dev-app"],
+        "admin": ["welcome-wedding-dev-admin"]
+      }
+    },
+    "welcome-wedding-prod": {
+      "hosting": {
+        "main": ["welcomewedding"],
+        "app": ["welcomewedding-app"],
+        "admin": ["welcomewedding-admin"]
+      }
+    }
+  }
+}
