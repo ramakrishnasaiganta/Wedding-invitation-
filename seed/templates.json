@@ -1,0 +1,87 @@
+[
+  {
+    "id": "traditional-telugu",
+    "name": "Traditional Telugu Wedding",
+    "description": "Classic Andhra/Telangana wedding with pelli pandiri motifs, mango-leaf thoranam greens and temple gold accents.",
+    "minPlan": "basic",
+    "theme": {
+      "primary": "#7f1d1d",
+      "accent": "#d4af37",
+      "background": "#fdf8ec",
+      "text": "#3f2d20",
+      "fontHeading": "Playfair Display",
+      "fontBody": "Poppins"
+    },
+    "sections": ["welcome", "countdown", "couple", "family", "events", "gallery", "video", "venue", "rsvp"],
+    "languages": ["en", "te"],
+    "active": true
+  },
+  {
+    "id": "royal-indian",
+    "name": "Royal Indian Wedding",
+    "description": "Palace-inspired luxury: deep burgundy, champagne gold and ivory with ornate Mughal arches and royal monograms.",
+    "minPlan": "premium",
+    "theme": {
+      "primary": "#5b0a1e",
+      "accent": "#c9a227",
+      "background": "#fffaf0",
+      "text": "#2d1a12",
+      "fontHeading": "Cinzel",
+      "fontBody": "Poppins"
+    },
+    "sections": ["welcome", "countdown", "couple", "family", "events", "gallery", "video", "venue", "rsvp"],
+    "languages": ["en", "te"],
+    "active": true
+  },
+  {
+    "id": "modern-minimalist",
+    "name": "Modern Minimalist Wedding",
+    "description": "Clean, airy design with soft neutrals, elegant serif type and lots of white space for a contemporary couple.",
+    "minPlan": "basic",
+    "theme": {
+      "primary": "#374151",
+      "accent": "#b76e79",
+      "background": "#ffffff",
+      "text": "#1f2937",
+      "fontHeading": "Cormorant Garamond",
+      "fontBody": "Inter"
+    },
+    "sections": ["welcome", "countdown", "couple", "events", "gallery", "venue", "rsvp"],
+    "languages": ["en", "te"],
+    "active": true
+  },
+  {
+    "id": "south-indian-floral",
+    "name": "South Indian Floral Wedding",
+    "description": "Banana-stem and jasmine floral frames, silk-saree colours and kolam patterns for a fragrant southern celebration.",
+    "minPlan": "premium",
+    "theme": {
+      "primary": "#14532d",
+      "accent": "#eab308",
+      "background": "#fefce8",
+      "text": "#333026",
+      "fontHeading": "Playfair Display",
+      "fontBody": "Poppins"
+    },
+    "sections": ["welcome", "countdown", "couple", "family", "events", "gallery", "video", "venue", "rsvp"],
+    "languages": ["en", "te"],
+    "active": true
+  },
+  {
+    "id": "muslim-nikah",
+    "name": "Muslim Wedding Invitation",
+    "description": "Elegant Nikah and Walima invitation with geometric arabesque patterns, emerald and gold, and Bismillah calligraphy header.",
+    "minPlan": "basic",
+    "theme": {
+      "primary": "#064e3b",
+      "accent": "#d4af37",
+      "background": "#fbf7ee",
+      "text": "#1f2a24",
+      "fontHeading": "Amiri",
+      "fontBody": "Poppins"
+    },
+    "sections": ["welcome", "countdown", "couple", "family", "events", "gallery", "venue", "rsvp"],
+    "languages": ["en"],
+    "active": true
+  }
+]
